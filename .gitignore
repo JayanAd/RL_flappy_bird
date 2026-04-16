@@ -1,0 +1,8 @@
+venv/
+*.pt
+__pycache__/
+*.log
+*.csv
+*.json
+
+runs/
